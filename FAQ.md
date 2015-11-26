@@ -52,4 +52,4 @@ It was caused by package.json. You can find out which plugin is causing this iss
 
 ### How could I generate all the parameters required in payment request?
 
-Here is a [php demo](https://github.com/xu-li/cordova-plugin-wechat-example/blob/master/server/payment_demo.php for php demo) for that.
+Here is a [php demo](https://github.com/xu-li/cordova-plugin-wechat-example/blob/master/server/payment_demo.php) for that.
