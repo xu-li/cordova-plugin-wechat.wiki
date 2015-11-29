@@ -24,7 +24,7 @@ if (typeof Wechat !== 'undefined') {
 ~~~
 (Thanks @winsonchan and @Jeff-Tian)
 
-## Installation
+## Installation/Uninstallation
 
 ### TypeError: Cannot convert undefined or null to object
 
@@ -40,13 +40,19 @@ TypeError: Cannot convert undefined or null to object
 
 It was caused by package.json. You can find out which plugin is causing this issue by adding console.log(lookupPlugin); in the for loop in /usr/local/lib/node_modules/ionic/node_modules/ionic-app-lib/lib/state.js at line 730. Then, reinstall that plugin will solve the issue.
 
+### TypeError: Cannot read property 'buffer' of undefined
+
+See [CB7781](https://issues.apache.org/jira/browse/CB-7781)
+
 ## Sharing
+
+### Is it required for my app to be approved by Wechat in order to test?
+
+For android, yes. For iOS, no.
 
 ### After sharing, it doesn't return back to my app.
 
 (iOS)Please make sure the URL Type is correct. (Android) Your [app signature](https://open.weixin.qq.com/cgi-bin/showdocument?action=dir_list&t=resource/res_list&verify=1&id=open1419318060&token=&lang=zh_CN) is correct.
-
-
 
 ## Payment
 
