@@ -59,3 +59,7 @@ For android, yes. For iOS, no.
 ### How could I generate all the parameters required in payment request?
 
 Here is a [php demo](https://github.com/xu-li/cordova-plugin-wechat-example/blob/master/server/payment_demo.php) for that.
+
+### Is there any debugging tool?
+
+[微信公众平台支付接口调试工具](https://pay.weixin.qq.com/wiki/tools/signverify/).
