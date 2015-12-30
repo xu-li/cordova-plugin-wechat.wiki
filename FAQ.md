@@ -60,6 +60,18 @@ For android, yes. For iOS, no.
 
 Here is a [php demo](https://github.com/xu-li/cordova-plugin-wechat-example/blob/master/server/payment_demo.php) for that.
 
-### Is there any debugging tool?
+## Debugging
+
+### Debugging in Android
+
+You can replace the libammsdk.jar with libammsdk_debug.jar, and find the debugging messages in logcat. For example:
+
+```bash
+# assume you are at your project's root folder
+cp plugins/xu.li.cordova.wechat/src/android/libammsdk_debug.jar platforms/android/libs/libammsdk.jar
+adb logcat | grep 'MicroMsg.SDK'
+```
+
+### Is there any debugging tool for payment API?
 
 [微信公众平台支付接口调试工具](https://pay.weixin.qq.com/wiki/tools/signverify/).
