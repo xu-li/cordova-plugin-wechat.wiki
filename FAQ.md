@@ -6,24 +6,6 @@
 
 The benefit of using an official sdk is that we will have all the features provided by the official sdk, such as authentication, payment, analytics, and much more. Compared with using OS's default sharing feature, it loses the flexibility of sharing on other platforms, such as weibo, facebook, twitter, etc.
 
-### Rejected by Apple app store claiming we should provide ways to allow people to authenticate/login with WeChat for people without installing the WeChat app.
-
-You can hide the Wechat Login button if the wechat app is not installed.
-
-~~~
-$scope.showWechatLogin = false;
-if (typeof Wechat !== 'undefined') {
-    Wechat.isInstalled(function (installed) {
-        if (installed) {
-             // Only show wechat login button if the Wechat App was detected
-            $scope.showWechatLogin = true;
-        }
-    }, function (reason) {
-    });
-}
-~~~
-(Thanks @winsonchan and @Jeff-Tian)
-
 ## Installation/Uninstallation
 
 ### TypeError: Cannot convert undefined or null to object
@@ -42,7 +24,7 @@ It was caused by package.json. You can find out which plugin is causing this iss
 
 ### TypeError: Cannot read property 'buffer' of undefined
 
-See [CB7781](https://issues.apache.org/jira/browse/CB-7781)
+See [CB7781](https://issues.apache.org/jira/browse/CB-7781).
 
 ## Sharing
 
@@ -75,3 +57,27 @@ adb logcat | grep 'MicroMsg.SDK'
 ### Is there any debugging tool for payment API?
 
 [微信公众平台支付接口调试工具](https://pay.weixin.qq.com/wiki/tools/signverify/).
+
+## Publish
+
+### ld: bitcode bundle could not be generated (iOS)
+
+Change *Enable bitcode* to *No*. See http://stackoverflow.com/questions/30848208/new-warnings-in-ios9.
+
+### Rejected by Apple app store claiming we should provide ways to allow people to authenticate/login with WeChat for people without installing the WeChat app.
+
+You can hide the Wechat Login button if the wechat app is not installed.
+
+~~~
+$scope.showWechatLogin = false;
+if (typeof Wechat !== 'undefined') {
+    Wechat.isInstalled(function (installed) {
+        if (installed) {
+             // Only show wechat login button if the Wechat App was detected
+            $scope.showWechatLogin = true;
+        }
+    }, function (reason) {
+    });
+}
+~~~
+(Thanks @winsonchan and @Jeff-Tian)
